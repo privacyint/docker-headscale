@@ -4,8 +4,8 @@
 # Tool version arguments
 # Bump these every time there is a new release.
 # We're pulling these from github source, don't forget to bump the checksum!
-ARG HEADSCALE_VERSION="0.29.8"
-ARG HEADSCALE_SHA256="4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b"
+ARG HEADSCALE_VERSION="0.29.9"
+ARG HEADSCALE_SHA256="b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746"
 
 ARG LITESTREAM_VERSION="0.5.21"
 ARG LITESTREAM_SHA256="c6bf22d41d4d33a1b7bdcab72babba74f412d20b3404ac4079dd32902c914cb6"
