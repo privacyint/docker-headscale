@@ -4,11 +4,11 @@
 # Tool version arguments
 # Bump these every time there is a new release.
 # We're pulling these from github source, don't forget to bump the checksum!
-ARG HEADSCALE_VERSION="0.29.8"
-ARG HEADSCALE_SHA256="4f55dc066924bdc234a4b300c7330df4fbd89d42ba180176b6335d4a3c19759b"
+ARG HEADSCALE_VERSION="0.29.9"
+ARG HEADSCALE_SHA256="b40becb5d94675a05fa7ec11a5ccd0c5c92ecaf03aee80afd3b0c05ef1cfe746"
 
-ARG LITESTREAM_VERSION="0.5.19"
-ARG LITESTREAM_SHA256="35d6df14ea5462e442a56f819318a6fd305ae7d9f8a5d9b71b27662124c2ec87"
+ARG LITESTREAM_VERSION="0.5.21"
+ARG LITESTREAM_SHA256="c6bf22d41d4d33a1b7bdcab72babba74f412d20b3404ac4079dd32902c914cb6"
 
 # We're building these from source, so we need to specify the versions here rather than hash
 ARG HEADSCALE_ADMIN_ENDPOINT="/admin"
@@ -18,7 +18,7 @@ ARG HEADSCALE_ADMIN_NODE_VERSION="25"
 
 # No checksum needed for these tools, we pull from official images
 ARG CADDY_VERSION="2.11.9"
-ARG MAIN_IMAGE_ALPINE_VERSION="3.25.0"
+ARG MAIN_IMAGE_ALPINE_VERSION="3.25.1"
 
 # github download links
 # These should never need adjusting unless the URIs change
